@@ -141,7 +141,7 @@ def main():
     nav.append(("about", "About"))
     if reviews: nav.append(("reviews", "Reviews"))
     if faq: nav.append(("faq", "FAQ"))
-    nav.append(("location", "Location"))
+    nav.append(("location", "Service Area"))
 
     city = addr.get("city", "")
     state = addr.get("state", "")
